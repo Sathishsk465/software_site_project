@@ -1,0 +1,12 @@
+/* Hidden state */
+.project-hidden {
+  opacity: 0;
+  transform: translateY(40px) scale(0.95);
+}
+
+/* Visible state */
+.project-show {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  transition: all 0.7s ease;
+}

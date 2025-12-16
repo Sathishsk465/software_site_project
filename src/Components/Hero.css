@@ -1,0 +1,21 @@
+.hero-text-hidden {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+.hero-text-show {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 1s ease;
+}
+
+.hero-button {
+  opacity: 0;
+  transform: scale(0.8);
+  transition: all 1s ease 0.3s;
+}
+
+.hero-text-show .hero-button {
+  opacity: 1;
+  transform: scale(1);
+}

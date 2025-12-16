@@ -1,0 +1,10 @@
+.services-hidden {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+.services-show {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.7s ease;
+}

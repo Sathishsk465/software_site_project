@@ -1,0 +1,39 @@
+/* Image */
+.hidden-left {
+  opacity: 0;
+  transform: translateX(-60px);
+}
+.slide-in-left {
+  opacity: 1;
+  transform: translateX(0);
+  transition: all 1s ease;
+}
+
+/* Text */
+.hidden-right {
+  opacity: 0;
+  transform: translateX(60px);
+}
+.slide-in-right {
+  opacity: 1;
+  transform: translateX(0);
+  transition: all 1s ease;
+}
+
+/* Stats */
+.fade-hidden {
+  opacity: 0;
+  transform: translateY(20px);
+}
+.fade-in-delay {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.7s ease;
+}
+
+/* Button */
+.fade-in-up {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.7s ease;
+}

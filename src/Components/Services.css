@@ -1,0 +1,12 @@
+/* Hidden state */
+.service-hidden {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+/* Visible state */
+.service-show {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.7s ease;
+}
